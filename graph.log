@@ -1,0 +1,24 @@
+* cd23eaf Agregando 2 parrafos
+*   7e3a070 Resolviendo conflicto en estaciones del año y fecha de inicio
+|\  
+| * b76114a Agregando las estaciones del año
+* | 1001381 Agregando estaciones del año con fecha de inicio
+|/  
+*   bffc17e Resolviendo conflicto merge main/hmtl en el documento index.html
+|\  
+| * d0fe597 Agregando index.js al index.html
+* | 9036874 Agregamos la etiqueta <ul> para una lista desordenada
+* |   e8a49d6 Merge branch 'js'
+|\ \  
+| * | c8c7a4b Creando un archivo JS llamado script.js
+* | | f12a30d Creando style.css
+| |/  
+|/|   
+* | 8fb4484 Creando index.html
+|/  
+* 4495468 Ignorando archivos .exe
+* 0d99a8c Cambie el nombre de manera correcta de LICENCE a license.txt
+* 9e83d8b Creando licencia del repositorio
+* d431d59 Agregando mas contenido al README
+* 1cf72b2 Agregando contenido inicial al README
+* 6680d95 Primer commit :D
